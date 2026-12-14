@@ -83,6 +83,7 @@ Interpretation:
 Entropy measures the **disorder** or **randomness** of a system.  
 In this simulation:
 - The cube represents a **closed system**.  
+- All particles start packed into **one corner** (a single subcube), an ordered, low-entropy state.  
 - Particles bounce elastically within boundaries.  
 - Over time, as particles spread more uniformly, the **average entropy increases**.  
 

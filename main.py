@@ -15,10 +15,12 @@ import math
 class Particle:
     def __init__(self, cube_size):
         self.radius = cube_size / 37
+        # Start every particle in one corner (a low-entropy state) so the
+        # spreading out over time is visible.
         self.pos = QVector3D(
-            random.uniform(-cube_size, cube_size),
-            random.uniform(-cube_size, cube_size),
-            random.uniform(-cube_size, cube_size)
+            random.uniform(-cube_size, -cube_size / 2),
+            random.uniform(-cube_size, -cube_size / 2),
+            random.uniform(-cube_size, -cube_size / 2)
         )
 
         vx, vy, vz = [random.uniform(-1, 1) for _ in range(3)]
